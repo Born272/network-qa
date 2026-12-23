@@ -15,7 +15,7 @@
 
 ## Стек
 
-Python 3.8, pytest, requests, netmiko (для реальных устройств), Allure, GitHub Actions.
+Python 3.8, pytest, requests, netmiko (для реальных устройств), Allure Отчёты Allure можно сгенерировать локально, GitHub Actions.
 
 ## Запуск
 
